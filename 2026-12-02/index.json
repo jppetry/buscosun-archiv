@@ -1,0 +1,19 @@
+{
+  "schema": 5,
+  "kind": "punktarchiv/day",
+  "day": "2026-12-02",
+  "updatedAt": "2026-12-02T23:38:18.818Z",
+  "slots": [
+    {
+      "file": "2323.json.gz",
+      "bytes": 60009888,
+      "sha256": "c73262f4c5c32b5a0a5e49abc4363d45e2833bde157ff8ff4ce1cd133eb5b05b",
+      "conflict": false,
+      "slotAt": "2026-12-02T23:23:00.000Z",
+      "points": 2069,
+      "createdAt": "2026-12-02T23:23:27.774Z",
+      "codeHash": "487cd0d",
+      "indexCommit": "260a9c27cbc452a4b6baacb4e985706cbbdd195d"
+    }
+  ]
+}

@@ -1689,13 +1689,33 @@
    ]
   },
   "2026-12-04": {
-   "spots": [],
+   "spots": [
+    "2026120400"
+   ],
    "poiStations": 24,
-   "texts": 3,
+   "texts": 9,
    "wtempStations": 18,
    "visDmiStations": 5,
-   "lakeObsStations": 41
+   "lakeObsStations": 41,
+   "band": [
+    "2026120400"
+   ],
+   "sight": [
+    "2026120400"
+   ],
+   "current": [
+    "2026120400"
+   ],
+   "wtempModel": [
+    "202612040437"
+   ],
+   "lakes": [
+    "2026120400-w2026120321"
+   ],
+   "lakesWt": [
+    "202612040551"
+   ]
   }
  },
- "updatedAt": "2026-12-04T01:20:43.962Z"
+ "updatedAt": "2026-12-04T06:47:43.659Z"
 }

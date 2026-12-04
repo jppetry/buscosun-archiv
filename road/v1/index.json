@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "product": "road-archive-index",
- "updatedAt": "2026-12-03T21:33:01.632Z",
+ "updatedAt": "2026-12-04T01:16:01.667Z",
  "days": {
   "2026-10-02": {
    "halves": {
@@ -659,22 +659,40 @@
   },
   "2026-12-03": {
    "slots": {
-    "logged": 86,
-    "published": 86
+    "logged": 96,
+    "published": 96
    },
    "hz": {
-    "slots": 86,
-    "complete": 86,
+    "slots": 96,
+    "complete": 96,
     "from": "2612030000",
-    "to": "2612032115"
+    "to": "2612032345"
    },
    "halves": {
+    "12": {
+     "stations": 1375,
+     "filledSlots": 48,
+     "quarantineSlots": 48,
+     "quarantineEntries": 22935
+    },
     "00": {
      "stations": 1380,
      "filledSlots": 48,
      "quarantineSlots": 48,
      "quarantineEntries": 23835
     }
+   }
+  },
+  "2026-12-04": {
+   "slots": {
+    "logged": 5,
+    "published": 5
+   },
+   "hz": {
+    "slots": 5,
+    "complete": 5,
+    "from": "2612040000",
+    "to": "2612040100"
    }
   }
  }

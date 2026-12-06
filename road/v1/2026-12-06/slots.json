@@ -3850,6 +3850,630 @@
     "bytes": 623792,
     "ms": 1249
    }
+  },
+  "2612061830": {
+   "slot": "2612061830",
+   "publish": true,
+   "points": 1523,
+   "values": 12279,
+   "rejected": 296,
+   "share": 0.0241,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T18:33:46.000Z",
+   "derivedAt": "2026-12-06T18:42:07.412Z",
+   "deriveMs": 1717,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1716,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 208,
+     "nass": 564,
+     "glatteis": 41,
+     "schnee": 57,
+     "aqua": 14,
+     "nebel": 1662,
+     "gischt": 17,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1308,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612061830",
+     "fc": {
+      "run": "2612061818",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612061835",
+     "rvMode": "max",
+     "konrad": "20261206T183500",
+     "runs": "2026120615",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 615391,
+    "ms": 1231
+   }
+  },
+  "2612061845": {
+   "slot": "2612061845",
+   "publish": true,
+   "points": 1521,
+   "values": 12267,
+   "rejected": 304,
+   "share": 0.0248,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T18:48:02.000Z",
+   "derivedAt": "2026-12-06T18:57:09.857Z",
+   "deriveMs": 1772,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1717,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 209,
+     "nass": 560,
+     "glatteis": 42,
+     "schnee": 55,
+     "aqua": 16,
+     "nebel": 1662,
+     "gischt": 19,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1308,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612061845",
+     "fc": {
+      "run": "2612061818",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612061850",
+     "rvMode": "max",
+     "konrad": "20261206T185000",
+     "runs": "2026120615",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 615187,
+    "ms": 1260
+   }
+  },
+  "2612061900": {
+   "slot": "2612061900",
+   "publish": true,
+   "points": 1525,
+   "values": 12278,
+   "rejected": 310,
+   "share": 0.0252,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T19:03:05.000Z",
+   "derivedAt": "2026-12-06T19:12:13.480Z",
+   "deriveMs": 1778,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1716,
+    "unknown": 4,
+    "byHazard": {
+     "reif": 210,
+     "nass": 565,
+     "glatteis": 41,
+     "schnee": 54,
+     "aqua": 16,
+     "nebel": 1662,
+     "gischt": 19,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1308,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612061900",
+     "fc": {
+      "run": "2612061818",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612061905",
+     "rvMode": "max",
+     "konrad": "20261206T190500",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 616499,
+    "ms": 1273
+   }
+  },
+  "2612061915": {
+   "slot": "2612061915",
+   "publish": true,
+   "points": 1522,
+   "values": 12282,
+   "rejected": 311,
+   "share": 0.0253,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T19:19:34.000Z",
+   "derivedAt": "2026-12-06T19:27:04.290Z",
+   "deriveMs": 1770,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1719,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 221,
+     "nass": 564,
+     "glatteis": 36,
+     "schnee": 52,
+     "aqua": 13,
+     "nebel": 1670,
+     "gischt": 16,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1320,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612061915",
+     "fc": {
+      "run": "2612061916",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612061920",
+     "rvMode": "max",
+     "konrad": "20261206T192000",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 618234,
+    "ms": 1266
+   }
+  },
+  "2612061930": {
+   "slot": "2612061930",
+   "publish": true,
+   "points": 1525,
+   "values": 12279,
+   "rejected": 311,
+   "share": 0.0253,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T19:33:19.000Z",
+   "derivedAt": "2026-12-06T19:42:10.569Z",
+   "deriveMs": 1793,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1719,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 214,
+     "nass": 572,
+     "glatteis": 35,
+     "schnee": 57,
+     "aqua": 16,
+     "nebel": 1666,
+     "gischt": 19,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1304,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612061930",
+     "fc": {
+      "run": "2612061916",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612061935",
+     "rvMode": "max",
+     "konrad": "20261206T193500",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 613665,
+    "ms": 1283
+   }
+  },
+  "2612061945": {
+   "slot": "2612061945",
+   "publish": true,
+   "points": 1522,
+   "values": 12271,
+   "rejected": 307,
+   "share": 0.025,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T19:48:04.000Z",
+   "derivedAt": "2026-12-06T19:57:18.393Z",
+   "deriveMs": 1747,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1719,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 213,
+     "nass": 572,
+     "glatteis": 35,
+     "schnee": 51,
+     "aqua": 21,
+     "nebel": 1666,
+     "gischt": 24,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1304,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612061945",
+     "fc": {
+      "run": "2612061916",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612061950",
+     "rvMode": "max",
+     "konrad": "20261206T195000",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 614344,
+    "ms": 1243
+   }
+  },
+  "2612062000": {
+   "slot": "2612062000",
+   "publish": true,
+   "points": 1525,
+   "values": 12258,
+   "rejected": 308,
+   "share": 0.0251,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T20:03:05.000Z",
+   "derivedAt": "2026-12-06T20:12:07.741Z",
+   "deriveMs": 1841,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1720,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 175,
+     "nass": 582,
+     "glatteis": 55,
+     "schnee": 89,
+     "aqua": 21,
+     "nebel": 1685,
+     "gischt": 24,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1311,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612062000",
+     "fc": {
+      "run": "2612062001",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612062005",
+     "rvMode": "max",
+     "konrad": "20261206T200500",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 622422,
+    "ms": 1313
+   }
+  },
+  "2612062015": {
+   "slot": "2612062015",
+   "publish": true,
+   "points": 1521,
+   "values": 12235,
+   "rejected": 314,
+   "share": 0.0257,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T20:19:33.000Z",
+   "derivedAt": "2026-12-06T20:27:13.481Z",
+   "deriveMs": 1766,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1719,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 179,
+     "nass": 577,
+     "glatteis": 55,
+     "schnee": 92,
+     "aqua": 15,
+     "nebel": 1685,
+     "gischt": 18,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1312,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612062015",
+     "fc": {
+      "run": "2612062017",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612062020",
+     "rvMode": "max",
+     "konrad": "20261206T202000",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 621850,
+    "ms": 1268
+   }
+  },
+  "2612062030": {
+   "slot": "2612062030",
+   "publish": true,
+   "points": 1525,
+   "values": 12298,
+   "rejected": 304,
+   "share": 0.0247,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T20:33:37.000Z",
+   "derivedAt": "2026-12-06T20:42:09.134Z",
+   "deriveMs": 1970,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1721,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 176,
+     "nass": 581,
+     "glatteis": 67,
+     "schnee": 101,
+     "aqua": 16,
+     "nebel": 1686,
+     "gischt": 19,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1293,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612062030",
+     "fc": {
+      "run": "2612062017",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612062035",
+     "rvMode": "max",
+     "konrad": "20261206T203500",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 622586,
+    "ms": 1427
+   }
+  },
+  "2612062045": {
+   "slot": "2612062045",
+   "publish": true,
+   "points": 1522,
+   "values": 12279,
+   "rejected": 312,
+   "share": 0.0254,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T20:48:56.000Z",
+   "derivedAt": "2026-12-06T20:57:08.918Z",
+   "deriveMs": 2002,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1721,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 185,
+     "nass": 568,
+     "glatteis": 67,
+     "schnee": 106,
+     "aqua": 13,
+     "nebel": 1686,
+     "gischt": 16,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1293,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612062045",
+     "fc": {
+      "run": "2612062017",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612062050",
+     "rvMode": "max",
+     "konrad": "20261206T205000",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 622053,
+    "ms": 1440
+   }
+  },
+  "2612062100": {
+   "slot": "2612062100",
+   "publish": true,
+   "points": 1527,
+   "values": 12318,
+   "rejected": 304,
+   "share": 0.0247,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T21:03:07.000Z",
+   "derivedAt": "2026-12-06T21:12:08.166Z",
+   "deriveMs": 1996,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1721,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 198,
+     "nass": 576,
+     "glatteis": 67,
+     "schnee": 104,
+     "aqua": 21,
+     "nebel": 1686,
+     "gischt": 24,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1295,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612062100",
+     "fc": {
+      "run": "2612062017",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612062105",
+     "rvMode": "max",
+     "konrad": "20261206T210500",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 626531,
+    "ms": 1426
+   }
+  },
+  "2612062115": {
+   "slot": "2612062115",
+   "publish": true,
+   "points": 1524,
+   "values": 12290,
+   "rejected": 307,
+   "share": 0.025,
+   "groups": 23,
+   "dwdLastAt": "2026-12-06T21:19:36.000Z",
+   "derivedAt": "2026-12-06T21:27:06.889Z",
+   "deriveMs": 1970,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1724,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 197,
+     "nass": 565,
+     "glatteis": 55,
+     "schnee": 98,
+     "aqua": 21,
+     "nebel": 1697,
+     "gischt": 24,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1308,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612062115",
+     "fc": {
+      "run": "2612062117",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612062120",
+     "rvMode": "max",
+     "konrad": "20261206T212000",
+     "runs": "2026120618",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 624779,
+    "ms": 1421
+   }
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "product": "road-archive-index",
- "updatedAt": "2026-12-21T12:34:37.172Z",
+ "updatedAt": "2026-12-21T15:29:43.330Z",
  "days": {
   "2026-10-02": {
    "halves": {
@@ -1127,14 +1127,14 @@
   },
   "2026-12-21": {
    "slots": {
-    "logged": 50,
-    "published": 50
+    "logged": 62,
+    "published": 62
    },
    "hz": {
-    "slots": 50,
-    "complete": 50,
+    "slots": 62,
+    "complete": 62,
     "from": "2612210000",
-    "to": "2612211215"
+    "to": "2612211515"
    },
    "halves": {
     "00": {

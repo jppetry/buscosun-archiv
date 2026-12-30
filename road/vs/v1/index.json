@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "product": "road-vs-archive-index",
- "updatedAt": "2026-12-30T03:33:58.425Z",
+ "updatedAt": "2026-12-30T06:41:17.059Z",
  "days": {
   "2026-11-29": [
    {
@@ -1511,6 +1511,12 @@
     "stations": 1814,
     "shadow": 1208,
     "bytes": 840849
+   },
+   {
+    "run": "2026123003",
+    "stations": 1814,
+    "shadow": 1212,
+    "bytes": 851624
    }
   ]
  }
